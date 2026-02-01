@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conference RSVP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>NYC Tech Summit 2026</h1>
+        <p>March 15, 2026 | 9:00 AM - 5:00 PM | Manhattan Conference Center</p>
+    </header>
+    <main>
+        <form action="https://formspree.io/f/mvzzbjdb" method="post">
+            <h2>Event RSVP</h2>
+            <section class="form-row">
+                <div class="form-field">
+                    <label for="first-name">First Name</label>
+                    <input type="text" name="firstName" id="first-name" required>
+                </div>
+                <div class="form-field">
+                    <label for="last-name">Last Name</label>
+                    <input type="text" name="lastName" id="last-name" required>
+                </div>
+            </section>
+            <section class="form-row">
+                <div class="form-field">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+                <div class="form-field">
+                    <label for="num-of-tickets">Number of Tickets</label>
+                    <input type="number" name="numOfTickets" id="num-of-tickets" min="1" max="10">
+                </div>
+            </section>
+            <fieldset class="radio-group">
+                <legend>Lunch Preference</legend>
+                <div class="radio-option">
+                    <input type="radio" id="preference-chicken" name="preference" value="chicken" />
+                    <label for="preference-chicken">Chicken</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="preference-fish" name="preference" value="fish" />
+                    <label for="preference-fish">Fish</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="preference-vege" name="preference" value="vege" />
+                    <label for="preference-vege">Vegetarian</label>
+                </div>
+            </fieldset>
+            <fieldset class="checkbox-field">
+                <legend>Select Workshop Sessions (Check all that apply)</legend>
+                <div class="checkbox-option">
+                    <input type="checkbox" name="Session1" class="workshop-sessions">
+                    <label for="workshop-sessions">Session 1</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" name="Session2" class="workshop-sessions">
+                    <label for="workshop-sessions">Session 2</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" name="Session3" class="workshop-sessions">
+                    <label for="workshop-sessions">Session 3</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" name="Session4" class="workshop-sessions">
+                    <label for="workshop-sessions">Session 4</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" name="Session5" class="workshop-sessions">
+                    <label for="workshop-sessions">Session 5</label>
+                </div>
+            </fieldset>
+            <section class="form-field" id="notesbox">
+                <label for="notes">Special Requests or Notes</label>
+                <textarea id="notes" rows="5" cols="40"
+                    placeholder="Dietary restrictions, accessibility needs, questions, etc." name="notes"></textarea>
+            </section>
+            <button type="submit">Complete RSVP</button>
+        </form>
+    </main>
+    <footer>
+        <p>Copyright © 2026 NYC Tech Summit</p>
+    </footer>
+</body>
+
+</html>
